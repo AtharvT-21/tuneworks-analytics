@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tune Works Store</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f4f4f4;
+        }
+        .product {
+            background: white;
+            padding: 20px;
+            margin: 20px;
+            display: inline-block;
+            border-radius: 10px;
+        }
+        button {
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+
+    <!-- 🔴 GOOGLE ANALYTICS CODE WILL COME HERE -->
+</head>
+
+<body>
+
+<h1>🎧 Tune Works</h1>
+<p>Premium Audio Store</p>
+
+<div class="product">
+    <h3>Wireless Headphones</h3>
+    <button onclick="buyNow()">Buy Now</button>
+</div>
+
+<div class="product">
+    <h3>Bluetooth Speaker</h3>
+    <button onclick="buyNow()">Buy Now</button>
+</div>
+
+<script>
+function buyNow() {
+    alert("Product Added!");
+
+    // Event tracking
+    gtag('event', 'buy_click', {
+        'event_category': 'ecommerce',
+        'event_label': 'buy_button'
+    });
+}
+</script>
+
+</body>
+</html>
